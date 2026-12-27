@@ -45,9 +45,3 @@ La lógica clínica, los cálculos antropométricos, la evaluación del desarrol
 - **Android Studio** (versión reciente compatible con Gradle Kotlin DSL)
 - **JDK** configurado según `gradle.properties`
 - Dispositivo o emulador Android
-
-## 🚀 Instalación y ejecución
-
-1. Clona este repositorio:
-   ```bash
-   git clone [https://github.com/Jey2121/CRED-APP.git](https://github.com/Jey2121/CRED-APP.git)

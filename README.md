@@ -6,6 +6,22 @@
 
 Aplicación Android desarrollada en Kotlin/Gradle para la gestión y evaluación en el marco de **CRED** (Control de Crecimiento y Desarrollo), incluyendo módulos de antropometría y evaluación del desarrollo infantil (EDI).
 
+## 📋 Normas técnicas y fuentes oficiales (MINSA / OMS)
+
+La lógica clínica, los cálculos antropométricos, la evaluación del desarrollo infantil y el registro de información de **CrediApp** están alineados con los siguientes documentos normativos vigentes del Ministerio de Salud del Perú (MINSA) y estándares internacionales:
+
+### Crecimiento y Desarrollo (CRED)
+* **NTS N° 238-MINSA/DGIESP-2025** — *Norma Técnica de Salud para el Control de Crecimiento y Desarrollo del Niño* (0 hasta los 11 años, 11 meses y 29 días).
+* **NTS N° 137-MINSA/2017/DGIESP** (R.M. N° 537-2017/MINSA) — *Norma Técnica de Salud para el Control del Crecimiento y Desarrollo de la Niña y el Niño Menores de Cinco Años* (referencia histórica y criterios de evaluación del desarrollo con **EEDP** de 0 a 24 meses y **TEPSI** de 2 a 5 años).
+
+### Valoración Nutricional Antropométrica
+* **R.M. N° 034-2024/MINSA** — *Guía Técnica para la Valoración Nutricional Antropométrica de la Niña y el Niño de 0 a 11 Años*.
+* **Patrones de Crecimiento Infantil de la OMS (Z-scores)** — Curvas y desviaciones estándar para Peso/Edad, Talla/Edad, Peso/Talla e IMC/Edad.
+
+### Prevención y Control de la Anemia
+* **NTS N° 213-MINSA/DGIESP-2024** (R.M. N° 251-2024-MINSA) — *Norma Técnica de Salud: Prevención y control de la anemia por deficiencia de hierro en el niño y la niña, adolescentes, mujeres en edad fértil, gestantes y puérperas* (incluye criterios de ajuste de hemoglobina por altitud según directrices OMS 2024).
+* **Manual de Registro y Codificación HIS (MINSA, 2024)** — *Prevención y control de la anemia por deficiencia de hierro* para el registro estandarizado de prestaciones y dosis de suplementación.
+
 ## 📁 Estructura del repositorio
 
 - `aplicación/`: Código fuente principal de la aplicación.
